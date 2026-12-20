@@ -18,7 +18,7 @@ void main() {
 
   // 3. Null Safety (?, ??, ?.)
   String? nickname;
-  print('3. Welcome, ${nickname ?? 'Guest'} (Length: ${nickname?.length})\n');
+  print('3. Welcome, ${nickname ?? 'Shoaib'} (Length: ${nickname?.length}) \n');
 
   // 4. FizzBuzz (1 to 30)
   print('4. FizzBuzz (1 to 30):');

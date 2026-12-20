@@ -6,5 +6,5 @@ My daily progress learning Dart, Flutter UI, state management, and real-world ap
 
 | Folder | Description | Status |
 | :--- | :--- | :--- |
-| [`day_00/`](./day_00) | Flutter environment setup & initial counter app | Completed |
+| [`day_00_env_setup/`](./day_00_env_setup) | Flutter environment setup & initial counter app | Completed |
 | [`dart-practice/`](./dart-practice) | Day 1–3 Dart exercises (Basics, OOP models, Collections & Async) | In Progress (Day 2 Done) |
