@@ -1,17 +1,13 @@
-# day_00
+# Flutter Environment Setup (Day 0)
 
-A new Flutter project.
+Initial Flutter project verifying local development environment setup (`flutter doctor`), device execution, and Hot Reload workflow.
 
-## Getting Started
+## Completed Checklist
+- Flutter SDK, Android Toolchain, Git, and VS Code configured
+- Default counter application tested with Hot Reload
+- Initialized Git repository with Conventional Commits
 
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Run Locally
+```bash
+flutter pub get
+flutter run
